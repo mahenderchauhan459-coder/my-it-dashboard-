@@ -1,0 +1,12 @@
+{
+  "title": "IT / OT INFRASTRUCTURE DASHBOARD",
+  "timezone": "browser",
+  "schemaVersion": 38,
+  "style": "dark",
+  "panels": [
+    { "type": "stat", "title": "OVERALL HEALTH", "gridPos": { "h": 3, "w": 4, "x": 0, "y": 0 } },
+    { "type": "stat", "title": "OVERALL UPTIME", "gridPos": { "h": 3, "w": 4, "x": 4, "y": 0 } },
+    { "type": "piechart", "title": "🎥 CCTV INFRASTRUCTURE", "gridPos": { "h": 7, "w": 8, "x": 0, "y": 3 }, "options": { "pieType": "donut" } },
+    { "type": "table", "title": "🖥️ SERVER & VM LIST", "gridPos": { "h": 8, "w": 12, "x": 0, "y": 10 } }
+  ]
+}
